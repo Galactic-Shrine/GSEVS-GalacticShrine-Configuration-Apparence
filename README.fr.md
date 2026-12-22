@@ -12,8 +12,6 @@ Dépôt : `GSEVS-GalacticShrine-Configuration-Apparence`
 
 Fait le lien entre les modèles d’apparence et le format de configuration intégré GsC.
 
-**Statut :** En préparation pour le transfert GSEVS. Sources non publiées.
-
 **Crédit du projet :** ⋞Galactic-Shrine⋟.
 
 ## Documentation
