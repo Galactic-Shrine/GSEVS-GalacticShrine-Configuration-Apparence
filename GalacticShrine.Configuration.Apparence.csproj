@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<Nullable>enable</Nullable>
+		<TargetFrameworks>$(Frameworks)</TargetFrameworks>
+		<Product>$(AssemblyName.Replace("GalacticShrine", $(Authors)).Replace(".", " ")) $(Product)</Product>
+		<AssemblyTitle>$(Product)</AssemblyTitle>
+		<Description>⋞Galactic-Shrine⋟ Apparence - pont entre le moteur Apparence et le format GsC officiel de GalacticShrine.Configuration.</Description>
+		<AssemblyVersion>1.0.0.4</AssemblyVersion>
+		<FileVersion>$(AssemblyVersion)</FileVersion>
+		<Version>$(AssemblyVersion)</Version>
+		<Configurations>Debug;Patch Correctif;Minor;Major;Release</Configurations>
+		<PackageLicenseFile>LICENSE.md</PackageLicenseFile>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<None Include="..\..\..\LICENSE.md">
+			<Pack>True</Pack>
+			<PackagePath>\</PackagePath>
+		</None>
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\GalacticShrine.Apparence\GalacticShrine.Apparence.csproj" />
+		<ProjectReference Include="..\GalacticShrine.Configuration\GalacticShrine.Configuration.csproj" />
+		<ProjectReference Include="..\GalacticShrine\GalacticShrine.csproj" />
+	</ItemGroup>
+
+</Project>
